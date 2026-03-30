@@ -1,0 +1,4 @@
+dataset,collection,name,description,source_url
+listed-building,listed-buildings,Listed Buildings,Listed buildings from the National Heritage List for England,https://britishlistedbuildings.co.uk/data/all-entries.csv
+conservation-area,conservation-areas,Conservation Areas,Areas of special architectural or historic interest,https://files.planning.data.gov.uk/dataset/conservation-area.csv
+conservation-area-document,conservation-areas,Conservation Area Documents,Documents relating to conservation areas,https://files.planning.data.gov.uk/dataset/conservation-area-document.csv
